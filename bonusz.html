@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kedvezménylista</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #17172d, #34346b);
+      color: white;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    header h1 {
+      font-size: clamp(36px, 7vw, 58px);
+      margin: 0;
+      background: linear-gradient(90deg, #ffdc65, #ff79a9, #8ee8ff);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    header p {
+      color: #d3d3ee;
+      font-size: 18px;
+    }
+
+    .cards {
+      max-width: 1050px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      padding: 30px 22px;
+      border-radius: 22px;
+      text-align: center;
+      color: #25233c;
+      background: white;
+      box-shadow: 0 12px 30px #0004;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: scale(0.96);
+      box-shadow: 0 8px 20px #0005;
+    }
+
+    .card .emoji {
+      font-size: 45px;
+      margin-bottom: 15px;
+    }
+
+    .card h2 {
+      font-size: 23px;
+      margin: 10px 0;
+    }
+
+    .discount {
+      font-size: 48px;
+      font-weight: bold;
+      margin: 18px 0;
+    }
+
+    .card p {
+      line-height: 1.6;
+      color: #55536b;
+    }
+
+    .card button {
+      border: none;
+      border-radius: 30px;
+      padding: 13px 25px;
+      margin-top: 15px;
+      font-size: 15px;
+      font-weight: bold;
+      background: #29264d;
+      color: white;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .card button:hover {
+      background: #5750a0;
+    }
+
+    .pink { border-top: 7px solid #ff78a8; }
+    .pink .discount { color: #f04e91; }
+
+    .blue { border-top: 7px solid #69c9f5; }
+    .blue .discount { color: #299bd2; }
+
+    .yellow { border-top: 7px solid #ffd35c; }
+    .yellow .discount { color: #e5a900; }
+
+    footer {
+      text-align: center;
+      margin-top: 45px;
+      color: #c9c9e6;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 28px 15px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Kedvezmények</h1>
+    <p>Válaszd ki a neked megfelelő ajánlatot!</p>
+  </header>
+
+  <main class="cards">
+
+    <article class="card pink">
+      <div class="emoji">🎟️</div>
+      <h2>10 alkalmas bérlet</h2>
+      <div class="discount">10%</div>
+      <p>
+        Fizess be előre 10 alkalmat,
+        és kapsz 10% kedvezményt!
+      </p>
+      <button onclick="alert('10 alkalmas bérlet')">
+        Érdekel
+      </button>
+    </article>
+
+    <article class="card blue">
+      <div class="emoji">📅</div>
+      <h2>20 napos bérlet</h2>
+      <div class="discount">19%</div>
+      <p>
+        Fizess be előre 20 napra,
+        és élvezd a 19% kedvezményt!
+      </p>
+      <button onclick="alert('20 napos bérlet')">
+        Érdekel
+      </button>
+    </article>
+
+    <article class="card yellow">
+      <div class="emoji">⭐</div>
+      <h2>Havi bérlet</h2>
+      <div class="discount">15%</div>
+      <p>
+        Fizess be előre 30–31 napra,
+        és 15% bónuszt kapsz!
+      </p>
+      <button onclick="alert('Havi bérlet')">
+        Érdekel
+      </button>
+    </article>
+
+  </main>
+
+  <footer>
+    © Kedvezménylista
+  </footer>
+
+</body>
+</html>
