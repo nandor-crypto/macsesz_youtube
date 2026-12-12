@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kedvezmények</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 35px 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#eee8ff,#ffe5ef);
+  color: #211d36;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+h1 { font-size: 40px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 22px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px #32235d15;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.card:hover {
+  transform: scale(.96);
+  box-shadow: 0 20px 40px #32235d30;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 18px;
+}
+
+.content h2 { margin-top: 0; }
+
+.discount {
+  color: #7657f6;
+  font-weight: bold;
+}
+
+button {
+  background: #7657f6;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+button:hover {
+  background: #ff6fae;
+}
+
+@media (max-width: 500px) {
+  h1 { font-size: 30px; }
+  .grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎁 Kedvezmények</h1>
+  <p>Fedezd fel a különleges ajánlatokat!</p>
+</header>
+
+<div class="grid">
+
+  <div class="card">
+    <img src="PXL_20261212_141843493~2.jpg">
+    <div class="content">
+      <h2>Első ajánlat</h2>
+      <p class="discount">Kiemelt kedvezmény</p>
+      <button onclick="alert('Első ajánlat')">Megnézem</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="PXL_20261212_144331106.jpg">
+    <div class="content">
+      <h2>Második ajánlat</h2>
+      <p class="discount">Különleges ajánlat</p>
+      <button onclick="alert('Második ajánlat')">Megnézem</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="PXL_20261212_144336070.jpg">
+    <div class="content">
+      <h2>Harmadik ajánlat</h2>
+      <p class="discount">Szuper kedvezmény</p>
+      <button onclick="alert('Harmadik ajánlat')">Megnézem</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="PXL_20261212_144341044.jpg">
+    <div class="content">
+      <h2>Negyedik ajánlat</h2>
+      <p class="discount">Újdonság</p>
+      <button onclick="alert('Negyedik ajánlat')">Megnézem</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="PXL_20261212_144345562.jpg">
+    <div class="content">
+      <h2>Ötödik ajánlat</h2>
+      <p class="discount">Ne maradj le!</p>
+      <button onclick="alert('Ötödik ajánlat')">Megnézem</button>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
